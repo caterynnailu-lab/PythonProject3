@@ -1,4 +1,4 @@
-URL_SERVICE = "https://cnt-da0ce6d0-11ee-45e5-87fe-b8eaeba7eed3.containerhub.tripleten-services.com"
-DOC_PATH = "/docs/"
+import data
 import configuration
 import requests
+import sender_stand_request
